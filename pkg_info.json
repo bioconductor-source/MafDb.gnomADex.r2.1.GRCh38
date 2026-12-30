@@ -1,0 +1,8 @@
+{
+  "filename": "MafDb.gnomADex.r2.1.GRCh38_3.10.0.tar.gz",
+  "maintainer": "Robert Castelo <robert.castelo@upf.edu>",
+  "package": "MafDb.gnomADex.r2.1.GRCh38",
+  "source_ver": "src/contrib/MafDb.gnomADex.r2.1.GRCh38_3.10.0.tar.gz",
+  "url": "https://bioconductor.org/packages/devel/data/annotation/src/contrib/MafDb.gnomADex.r2.1.GRCh38_3.10.0.tar.gz",
+  "version": "3.10.0"
+}
